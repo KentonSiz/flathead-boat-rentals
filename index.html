@@ -4,11 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Flathead Boat Rentals</title>
-    <meta name="claude:search" content="A cozy top-down pixel-art tycoon game where you run a boat rental dock on a mountain lake. Customers walk up to the dock and you click them to rent out boats during a five-minute real-time day, then review earnings at day end. A small management sim in the style of classic lakeside business games." />
+    <meta name="claude:search" content="A cozy top-down pixel-art tycoon game where you run a boat rental dock on a mountain lake. Customers walk up with a speech bubble saying which boat they want, and you check them out at the dock. Launch kayaks, jet skis, ski boats and pontoons in the morning, put them away before night, then repair, sell and buy boats each evening. A lakeside business management sim." />
     <style>
       html, body { margin: 0; height: 100%; background: #10202b; }
-      #game { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
-      canvas { image-rendering: pixelated; }
+      #game { width: 100%; height: 100%; }
+      /* The canvas is already 3x size, so smooth scaling keeps text readable. */
+      canvas { image-rendering: auto !important; }
     </style>
   </head>
   <body>
